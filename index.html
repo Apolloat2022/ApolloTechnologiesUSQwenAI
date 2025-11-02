@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Apollo Technologies US: AI agents & copilots for B2B SaaS and professional service firms. Deployed in 4–6 weeks. GDPR-ready, human-in-the-loop, no-code." />
+  <title>Apollo Technologies US | AI That Works for Your Business</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="apollo-favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e40af',
+            secondary: '#1e293b',
+            accent: '#f59e0b',
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body class="font-body bg-white text-gray-800 overflow-x-hidden">
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 bg-white/90 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <a href="#home" class="flex items-center space-x-2">
+        <img src="apollo-logo.png" alt="Apollo Technologies US Logo" class="h-10 w-auto">
+        <span class="text-xl font-semibold text-secondary hidden md:block">Apollo Technologies US</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#home" class="font-medium hover:text-accent transition">Home</a>
+        <a href="#solutions" class="font-medium hover:text-accent transition">Solutions</a>
+        <a href="#services" class="font-medium hover:text-accent transition">Services</a>
+        <a href="#about" class="font-medium hover:text-accent transition">About Us</a>
+        <a href="#" class="font-medium hover:text-accent transition">Blog</a>
+        <a href="#contact" class="font-medium hover:text-accent transition">Contact</a>
+        <a href="https://calendly.com/revanaglobal/30min" target="_blank"
+          class="bg-accent text-white px-4 py-2 rounded-lg font-semibold hover:bg-opacity-90 transition shadow-md">
+          Book a Call
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden text-secondary focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 px-6 bg-white/95 backdrop-blur-sm rounded-b-lg shadow-lg">
+      <div class="flex flex-col space-y-4">
+        <a href="#home" class="font-medium hover:text-accent transition">Home</a>
+        <a href="#solutions" class="font-medium hover:text-accent transition">Solutions</a>
+        <a href="#services" class="font-medium hover:text-accent transition">Services</a>
+        <a href="#about" class="font-medium hover:text-accent transition">About Us</a>
+        <a href="#" class="font-medium hover:text-accent transition">Blog</a>
+        <a href="#contact" class="font-medium hover:text-accent transition">Contact</a>
+        <a href="https://calendly.com/revanaglobal/30min" target="_blank"
+          class="bg-accent text-white px-4 py-2 rounded-lg font-semibold text-center hover:bg-opacity-90 transition">
+          Book a Call
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center text-center text-white overflow-hidden">
+    <div 
+      class="absolute inset-0 bg-cover bg-center bg-no-repeat z-0"
+      style="background-image: url('hero-bg.jpg'); background-size: cover;"
+    ></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/60 to-secondary z-10"></div>
+    <div class="relative z-20 max-w-4xl px-6" data-aos="fade-up">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 font-heading leading-tight">
+        AI That Works for Your Business,<br>Not Just Your Chat Window
+      </h1>
+      <p class="text-lg md:text-xl mb-10 max-w-3xl mx-auto opacity-90">
+        We help B2B SaaS companies and professional service firms embed intelligent AI agents that drive user success, reduce admin work, and accelerate growth. Delivered in 4 to 6 weeks.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#solutions" class="bg-primary hover:bg-opacity-90 text-white px-6 py-3 rounded-lg font-semibold transition shadow-lg">
+          For SaaS Companies
+        </a>
+        <a href="#solutions" class="bg-accent hover:bg-opacity-90 text-secondary px-6 py-3 rounded-lg font-semibold transition shadow-lg">
+          For Service Firms
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 font-heading text-secondary">Why Apollo AI Stands Out</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">🛡️</div>
+          <h3 class="font-semibold text-lg mb-2">GDPR-Ready Data Handling</h3>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">⚡</div>
+          <h3 class="font-semibold text-lg mb-2">7–10 Day Deployment</h3>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">👥</div>
+          <h3 class="font-semibold text-lg mb-2">Human-in-the-Loop by Default</h3>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">🧩</div>
+          <h3 class="font-semibold text-lg mb-2">No-Code, No-Nonsense AI</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions Section -->
+  <section id="solutions" class="py-20 bg-white" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 font-heading text-secondary">Tailored AI Solutions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <!-- SaaS Card -->
+        <div class="bg-primary/5 border border-primary/10 rounded-2xl p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-bold mb-4 text-primary font-heading">SaaS Companies</h3>
+          <p class="mb-6">Embed in-app copilots that boost retention and guide users to success.</p>
+          <a href="#services" class="text-accent font-semibold hover:underline">Learn More →</a>
+        </div>
+        <!-- Service Firms Card -->
+        <div class="bg-secondary/5 border border-secondary/10 rounded-2xl p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-bold mb-4 text-secondary font-heading">Service Firms</h3>
+          <p class="mb-6">Automate proposals, reporting and admin work to recover 10+ hours per week.</p>
+          <a href="#services" class="text-accent font-semibold hover:underline">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 font-heading text-secondary">Our AI Services</h2>
+      <p class="text-lg max-w-3xl mx-auto mb-16">We build vertical-specific AI agents that solve real business problems, fast.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-3">AI Agents and Copilots</h3>
+          <p>Intelligent assistants that guide users, answer questions, and drive adoption within your applications.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-3">Workflow Automation</h3>
+          <p>AI-powered automation for proposals, reporting, and administrative tasks that save your team hours.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-3">Integration and Deployment</h3>
+          <p>Seamless integration with your existing tools and platforms, delivered in 4 to 6 weeks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="py-20 bg-white" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 font-heading text-secondary text-center">How Our AI Agent Automates Proposals</h2>
+      <p class="text-center mb-10 max-w-3xl mx-auto">
+        Secure, fast, and built around your business rules — with guardrails from day one.
+      </p>
+
+      <div class="flex flex-col md:flex-row justify-between items-center mb-12 relative">
+        <div class="absolute top-8 left-1/2 transform -translate-x-1/2 w-1 h-full bg-accent/30 hidden md:block"></div>
+        <div class="z-10 bg-white p-6 rounded-xl shadow mb-6 md:mb-0 text-center md:text-left">
+          <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-white font-bold mx-auto md:mx-0 mb-3">1</div>
+          <p>Client inquiry</p>
+        </div>
+        <div class="z-10 bg-white p-6 rounded-xl shadow mb-6 md:mb-0 text-center md:text-left">
+          <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-white font-bold mx-auto md:mx-0 mb-3">2</div>
+          <p>AI agent activates</p>
+        </div>
+        <div class="z-10 bg-white p-6 rounded-xl shadow mb-6 md:mb-0 text-center md:text-left">
+          <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-white font-bold mx-auto md:mx-0 mb-3">3</div>
+          <p>Pulls secure CRM data</p>
+        </div>
+        <div class="z-10 bg-white p-6 rounded-xl shadow mb-6 md:mb-0 text-center md:text-left">
+          <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-white font-bold mx-auto md:mx-0 mb-3">4</div>
+          <p>Generates branded proposal</p>
+        </div>
+        <div class="z-10 bg-white p-6 rounded-xl shadow text-center md:text-left">
+          <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-white font-bold mx-auto md:mx-0 mb-3">5</div>
+          <p>Human reviews and sends</p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <p class="inline-flex items-center gap-2 bg-secondary/10 px-4 py-2 rounded-full">
+          <span>🔒 Every step follows the principle: "Automation without security is risk."</span>
+          <a href="#" class="text-accent hover:underline font-medium">Read our latest insights on AI agents</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6 font-heading text-secondary">About Apollo AI Agency</h2>
+          <p class="mb-6">
+            We specialize in crafting intelligent AI agents and copilots that revolutionize how B2B SaaS companies and professional service firms operate. Our AI solutions are designed to automate and optimize your business processes, from customer engagement to internal operations, delivering measurable results in weeks, not months.
+          </p>
+        </div>
+        <div class="md:w-1/2">
+          <img src="office-ai.jpg" alt="Modern office with AI interfaces" class="rounded-2xl shadow-lg w-full object-cover h-auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-gradient-to-r from-primary to-secondary text-white" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 font-heading">Let's Converse</h2>
+      <p class="text-xl mb-12 max-w-3xl mx-auto opacity-90">Ready to transform your business with AI? Get in touch with our team today.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <a href="https://app.vectorshift.ai/chatbots/deployed/67dcdcc59e912624fc8f0430" target="_blank"
+          class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl hover:bg-white/20 transition border border-white/20">
+          <h3 class="text-xl font-bold mb-2">Live Apollo Copilot</h3>
+          <p>Chat with our AI Copilot for instant answers to your questions</p>
+        </a>
+        <a href="https://calendly.com/revanaglobal/30min" target="_blank"
+          class="bg-accent text-secondary p-8 rounded-2xl font-bold hover:bg-opacity-90 transition">
+          <h3 class="text-xl font-bold mb-2">Book a Call</h3>
+          <p>Schedule a 30-minute consultation with our AI experts</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="bg-secondary text-white pt-16 pb-8">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <img src="apollo-logo.png" alt="Apollo Technologies US" class="h-10 mb-4">
+          <p class="text-gray-300">Professional, Innovative, and Transformative AI Solutions</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Contact</h4>
+          <p class="text-gray-300">📧 Robinpandey@apollotechnologiesus.com</p>
+          <p class="text-gray-300">📞 (469) 554-9909</p>
+          <p class="text-gray-300">📍 7511 Main Street, Suite 200<br>Frisco, TX 75034</p>
+          <p class="text-gray-400 mt-3">Business Hours: 9 AM – 6 PM CST, Mon–Fri</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#home" class="hover:text-accent transition">Home</a></li>
+            <li><a href="#solutions" class="hover:text-accent transition">Solutions</a></li>
+            <li><a href="#services" class="hover:text-accent transition">Services</a></li>
+            <li><a href="#about" class="hover:text-accent transition">About Us</a></li>
+            <li><a href="#" class="hover:text-accent transition">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Connect</h4>
+          <div class="flex space-x-4">
+            <!-- Replace # with actual URLs when available -->
+            <a href="#" class="text-accent hover:text-yellow-300 text-xl transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-accent hover:text-yellow-300 text-xl transition"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-accent hover:text-yellow-300 text-xl transition"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+        <p>© 2025 Apollo Technologies US. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Smooth Scroll -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Sticky Navbar
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-white', 'shadow-sm');
+      } else {
+        navbar.classList.remove('bg-white', 'shadow-sm');
+      }
+    });
+
+    // Initialize AOS
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+</body>
+</html>
